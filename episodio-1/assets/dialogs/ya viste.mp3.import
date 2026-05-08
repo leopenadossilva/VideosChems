@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cynmvmvp1chfi"
+path="res://.godot/imported/ya viste.mp3-810057849cfaea31507c4e664ba320a9.mp3str"
+
+[deps]
+
+source_file="res://assets/dialogs/ya viste.mp3"
+dest_files=["res://.godot/imported/ya viste.mp3-810057849cfaea31507c4e664ba320a9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
