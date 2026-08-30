@@ -15,6 +15,10 @@ run/main_scene="uid://be2gmdbq7thx5"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[editor]
+
+movie_writer/movie_file="/home/user1/Leo/VideosChems/episodio-1/TMPOUTPUT/chems-episodio1.avi"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
